@@ -1,0 +1,31 @@
+# Compiled object files
+*.o
+*.obj
+*.so
+*.dll
+*.dylib
+*.a
+*.lib
+*.exe
+*.out
+*.app
+
+# Arduino build artifacts
+*.hex
+*.bin
+*.elf
+*.map
+
+# Build directories and IDE files
+build/
+dist/
+Debug/
+Release/
+.vscode/
+.idea/
+*.swp
+*.swo
+*.DS_Store
+
+# Logs
+*.log
