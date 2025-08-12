@@ -1,0 +1,38 @@
+# Keywords for the BabelFish Library
+# Format: <keyword><tab><type>
+
+# Classes
+BabelFish	KEYWORD1
+BabelFishUart	KEYWORD1
+BabelFishCan	KEYWORD1
+ModuleInfo	KEYWORD1
+
+# Enumerations
+ErrorType	KEYWORD2
+InfoType	KEYWORD2
+WarningType	KEYWORD2
+
+# Functions
+handleInternalError	KEYWORD2
+initialise	KEYWORD2
+pollReceiveAndSend	KEYWORD2
+registerHandler	KEYWORD2
+sendMessage	KEYWORD2
+
+# Structs
+Error	KEYWORD2
+Info	KEYWORD2
+Warning	KEYWORD2
+BabelTarget	KEYWORD2
+BabelParamContext	KEYWORD2
+
+# Constants
+RAW	KEYWORD2
+BOOL	KEYWORD2
+ASCII	KEYWORD2
+INT32	KEYWORD2
+INT64	KEYWORD2
+FLOAT16	KEYWORD2
+FLOAT32	KEYWORD2
+FLOAT64	KEYWORD2
+
